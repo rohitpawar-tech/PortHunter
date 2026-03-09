@@ -4,7 +4,7 @@ Here is a comprehensive, professional, and visually appealing `README.md` file f
 
 You can save this content as `README.md` in the same directory as your Python script.
 
-```markdown
+
 # 🏹 PortHunter
 
 ![Python Version](https://img.shields.io/badge/python-3.6+-blue.svg)
@@ -141,13 +141,11 @@ Contributions, issues, and feature requests are welcome!
 
 Distributed under the MIT License. See `LICENSE` for more information.
 
----
+
 
 ## 👨‍💻 Author
 
 **Your Name** - *Initial Work* -https://github.com/rohitpawar-tech
 
----
 
 *Built with ❤️ using Python*
-```
